@@ -1,0 +1,30 @@
+{
+  "type": "module",
+  "engines": {
+    "node": ">=20.11.0"
+  },
+  "name": "magpie-git",
+  "files": [
+    "index.mjs",
+    "lib/",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "main": "./index.mjs",
+  "magpie": {
+    "name": "Git/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTEyIDJBMTAgMTAgMCAwIDAgOC45NCAyMS40OTFjLjUuMDkuNjgtLjIxOC42OC0uNDg0di0xLjg3Yy0yLjc4LjYwNC0zLjM3LTEuMTk4LTMuMzctMS4xOTgtLjQ1NC0xLjE1NS0xLjEwOC0xLjQ2LTEuMTA4LTEuNDYtLjkwNy0uNjE5LjA2OS0uNjA3LjA2OS0uNjA3IDEuMDAzLjA3IDEuNTMxIDEuMDMxIDEuNTMxIDEuMDMxLjg5IDEuNTI4IDIuMzQxIDEuMDg0IDIuOTEzLjgyNy4wOS0uNjQ0LjM1LTEuMDg0LjYzNS0xLjMzNC0yLjIyMS0uMjUyLTQuNTU1LTEuMTExLTQuNTU1LTQuOTUzIDAtMS4wOTQuMzktMS45ODcgMS4wMy0yLjY4Ny0uMTAzLS4yNTMtLjQ0Ny0xLjI3My4wOTgtMi42NDggMCAwIC44NC0uMjY5IDIuNzU1IDEuMDI2YTMuNTggMy41OCAwIDAgMSAyLjUwMyAwYzEuOTE0LTEuMjk1IDIuNzUzLTEuMDI2IDIuNzUzLTEuMDI2LjU0NyAxLjM3NS4yMDMgMi4zOTUuMDk5IDIuNjQ4LjY0MS42OSAxLjAzIDEuNTkzIDEuMDMgMi42ODcgMCAzLjg1My0yLjM0IDQuNjk4LTQuNTY1IDQuOTQ2LjM2LjMxLjY4LjkyLjY4IDEuODU2djIuNzQ4YzAgLjI2OS4xOC41ODIuNjg3LjQ4MUE5Ljk5OSA5Ljk5OSAwIDAgMCAxMiAyWiIvPjwvc3ZnPg=="
+  },
+  "version": "0.1.0",
+  "description": "magpie plugin: GitHub issue/PR watchers, release guard and diagnostics for every agent",
+  "exports": {
+    ".": "./index.mjs",
+    "./lib/release.js": "./lib/release.js",
+    "./lib/gh.js": "./lib/gh.js",
+    "./lib/watch.js": "./lib/watch.js",
+    "./package.json": "./package.json",
+    "./lib/state.js": "./lib/state.js",
+    "./lib/redact.js": "./lib/redact.js"
+  },
+  "license": "MIT"
+}
